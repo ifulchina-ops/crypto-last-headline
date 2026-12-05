@@ -8,20 +8,19 @@ Entry for the make.fun competition "The Headline From Crypto's Last Day":
 write the newspaper headline from crypto's last day in one line. The
 funniest, sharpest headline wins.
 
-## The headline (R2)
+## The headline (R3)
 
-> Exchange Halts Withdrawals Forever, Calls It 'The Ultimate HODL'; Customers Agree, Have No Choice
+> BITCOIN, 17, DIES; SURVIVED BY 21 MILLION COINS, NONE REACHABLE WITHOUT A PASSWORD
 
-R2 replaces the R1 headline after its blind-round result (#1642 of 1732,
-judge win rate 321065). R1 was a single mundane beat — a node operator
-saving $6 on electricity — with no finality frame and no reversal. The
-field's sharp headlines pair a last-day event with an ironic second
-beat and a crypto slogan turned against itself. R2 does that: an
-exchange freezing withdrawals forever is crypto's last day as
-bureaucratic euphemism, and "Customers Agree, Have No Choice" lands the
-dark reversal in plain newspaper voice. A tested backup headline
-("Bitcoin Closes at $0.00; 'Number Go Up' Support Group Meets Tuesdays
-at the Public Library") sits in the code behind the length guard.
+R3 replaces the R2 headline after its blind-round result (#1118 of 2423,
+judge win rate 374927). The judged-round sample of entries ranked 51-100
+shows the winners' method: 7 of 8 are obituaries — "CRYPTO, 17, DIES ..."
+with a second beat turning a crypto ritual against itself. R3 adopts
+that proven frame with a fresh second beat: the estate survives as 21
+million coins nobody can reach without a password, an inheritance no
+heir can claim. A tested backup headline ("CRYPTO, 17, DIES; FAMILY
+ASKS THAT IN LIEU OF FLOWERS, YOU FINALLY READ THE WHITEPAPER") sits in
+the code behind the length guard.
 
 ## How it works
 
